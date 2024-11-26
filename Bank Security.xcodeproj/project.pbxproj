@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		CE75F1902C8B0DAC001AD0A3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE75F18F2C8B0DAC001AD0A3 /* main.swift */; };
+		DDFB802B2CF5E4A8000140B4 /* Account1.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDFB802A2CF5E4A8000140B4 /* Account1.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -25,6 +26,7 @@
 /* Begin PBXFileReference section */
 		CE75F18C2C8B0DAC001AD0A3 /* Bank Security */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Bank Security"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE75F18F2C8B0DAC001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		DDFB802A2CF5E4A8000140B4 /* Account1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account1.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -58,6 +60,7 @@
 			isa = PBXGroup;
 			children = (
 				CE75F18F2C8B0DAC001AD0A3 /* main.swift */,
+				DDFB802A2CF5E4A8000140B4 /* Account1.swift */,
 			);
 			path = "Bank Security";
 			sourceTree = "<group>";
@@ -90,7 +93,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
-				LastUpgradeCheck = 1540;
+				LastUpgradeCheck = 1610;
 				TargetAttributes = {
 					CE75F18B2C8B0DAC001AD0A3 = {
 						CreatedOnToolsVersion = 15.4;
@@ -121,6 +124,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CE75F1902C8B0DAC001AD0A3 /* main.swift in Sources */,
+				DDFB802B2CF5E4A8000140B4 /* Account1.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -161,6 +165,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -224,6 +229,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -249,6 +255,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
@@ -258,6 +265,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
