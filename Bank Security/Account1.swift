@@ -11,6 +11,14 @@ let user: String = "Beate Beispiel"
 var age: Int = 39
 var adult: Bool = age >= 18
 var town: String = "Berlin"
-var streetAndNumber: String = "Breite Straße 123"
+var streetAndNumber: String = "Breite Straße"
+var number : Int = 123
 var email: String = "beate.beispiel@example.com"
-var phone: String = "+49123456789"
+var phone: Int = 49123456789
+
+//  "Als Bank möchte ich die Kontodaten korrekt abspeichern können."
+let bank: String = "Beispielbank Deutschland"
+let town2: String = "Berlin"
+let accountNumber: Int = 12345678
+let IBAN: String = "DE 1234 5678 9101 1213"
+var pin: Int = 1234
