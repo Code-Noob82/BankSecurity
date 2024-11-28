@@ -99,3 +99,14 @@ print (verschluesselt)
 
 var unverschluesselt: String = verschluesselt.replacing("😎", with: "A").replacing("😜", with: "B").replacing("ℹ️", with: "i").replacing("😄", with: "n").replacing("😉", with: "s").replacing("😊", with: "u")
 print (unverschluesselt)
+
+var emptynote: Bool = unverschluesselt.isEmpty
+print (emptynote)
+
+var zeichenlaenge: Int = unverschluesselt.count
+print (zeichenlaenge)
+
+let betrag: Bool = unverschluesselt.contains("Betrag")
+let kontonummer: Bool = unverschluesselt.contains("IBAN")
+let verwendungszweck: Bool = unverschluesselt.contains("Verwendungszweck")
+print (betrag, kontonummer, verwendungszweck)
