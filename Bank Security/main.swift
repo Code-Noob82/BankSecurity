@@ -59,8 +59,37 @@ print("Account Number: \(accountNumberSring)")
 
 var account: (accountNumber: Int, balance: Double, name: String) = (accountNumber, getAccountValue, user)
 
-print ("Der Kontoinhaber heißt \(account.name) die Kontonummer ist \(account.accountNumber) und der Kontostand beträgt \(account.balance)")
+print ("Die Kontoinhaberin heißt \(account.name) die Kontonummer ist \(account.accountNumber) und der Kontostand beträgt \(account.balance)")
 var abbuchung: Int = 100
 
 account.balance = account.balance - Double(abbuchung)
 print ("Der neue Kontostand beträgt \(String (format:"%.2f",account.balance)) nach Abbuchung von \(abbuchung)")  //
+
+
+//"Als Bank möchte ich den Kontostand des Kunden ändern können"
+
+account.balance = account.balance - 5
+print ("Der neue Kontostand beträgt \(String (format:"%.2f",account.balance)) nach Abbuchung von 5")
+
+var zinsen: Double = 0.05
+var berechneteZinsen: Double = account.balance * zinsen
+account.balance = account.balance + berechneteZinsen
+
+print ("Der neue Kontostand beträgt \(String (format:"%.2f",account.balance)) nach Zinsen")
+
+//"Als Nutzer möchte ich Überweisungen tätigen können."
+
+var transfer: (currency: String, amount: Double) = ("€", 500)
+let ueberweisung: String = "Ueberweisung\n Unverschluesselt"
+var transfernote: String = """
+Name: \(account.name)
+
+Bank: \(bank), \(town2)
+IBAN: \(IBAN)
+Betrag \(transfer.amount)
+Verwendungszweck: Für unsere kommende Islandreise -
+hier ist mein Beitrag zur gemeinsamen Abenteuerkasse,
+damit wir unvergessliche Erlebnisse schaffen können!)
+"""
+let transfernote2: String = (ueberweisung) + "\n" + (transfernote)
+print (transfernote2)
