@@ -22,5 +22,12 @@ let town2: String = "Berlin"
 let accountNumber: Int = 12345678
 let IBAN: String = "DE 1234 5678 9101 1213"
 var pin: Int = 1234
-let isAccountLocked = false // Konto ist nicht gesperrt
-var accountvalue: Double = 1530.40
+var isAccountLocked = false // Konto ist nicht gesperrt
+var getAccountValue: Double = 1530.40
+
+
+
+//  "Als Bank möchte ich Metadaten wie Bonität oder die NutzerID korrekt abspeichern können."
+let kontoId: UUID = UUID()
+var bonität: Int = 750
+var lastDebit: Int = Int(-100.00)
