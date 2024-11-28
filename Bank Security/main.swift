@@ -93,3 +93,6 @@ damit wir unvergessliche Erlebnisse schaffen können!)
 """
 let transfernote2: String = (ueberweisung) + "\n" + (transfernote)
 print (transfernote2)
+
+let verschluesselt: String = transfernote2.replacing("A", with: "😎").replacing("B", with: "😜").replacing("i", with: "ℹ️").replacing("n", with: "😄").replacing("s", with: "😎").replacing("u", with: "😊")
+print (verschluesselt)
