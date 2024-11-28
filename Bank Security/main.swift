@@ -89,7 +89,7 @@ IBAN: \(IBAN)
 Betrag \(transfer.amount)
 Verwendungszweck: Für unsere kommende Islandreise -
 hier ist mein Beitrag zur gemeinsamen Abenteuerkasse,
-damit wir unvergessliche Erlebnisse schaffen können!)
+damit wir unvergessliche Erlebnisse schaffen können!
 """
 let transfernote2: String = (ueberweisung) + "\n" + (transfernote)
 print (transfernote2)
@@ -110,3 +110,7 @@ let betrag: Bool = unverschluesselt.contains("Betrag")
 let kontonummer: Bool = unverschluesselt.contains("IBAN")
 let verwendungszweck: Bool = unverschluesselt.contains("Verwendungszweck")
 print (betrag, kontonummer, verwendungszweck)
+let firstChars = unverschluesselt.prefix(10)
+let lastChars = unverschluesselt.suffix(10)
+
+print (firstChars + "\n" + lastChars)
