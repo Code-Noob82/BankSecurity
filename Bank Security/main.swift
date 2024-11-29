@@ -114,3 +114,12 @@ let firstChars = unverschluesselt.prefix(10)
 let lastChars = unverschluesselt.suffix(10)
 
 print (firstChars + "\n" + lastChars)
+
+print (separator: "Hallo Beate", terminator: "Willkommen zurück!")
+
+
+print (separator: "Willkommen zurück!", terminator: ("Hallo Beate"))
+
+print ("Hallo Beate!", "Willkommen zurück!", "Schön, dass Du hier bist!", separator: "🤪")
+
+print ("Hallo Beate", "Willkommen zurück", "Schön, dass Du hier bist", separator: "🤪 ", terminator: "! ")
