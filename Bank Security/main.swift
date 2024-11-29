@@ -123,3 +123,20 @@ print (separator: "Willkommen zurück!", terminator: ("Hallo Beate"))
 print ("Hallo Beate!", "Willkommen zurück!", "Schön, dass Du hier bist!", separator: "🤪")
 
 print ("Hallo Beate", "Willkommen zurück", "Schön, dass Du hier bist", separator: "🤪 ", terminator: "! ")
+
+
+let usd: Double = 1.12
+let gpb: Double = 0.85
+let jpy: Double = 133.15
+
+let dollarAmount: Double = getAccountValue * usd
+
+print("Der Betrag in US-Dollar beträgt: \(dollarAmount)")
+
+let britishPoundAmount: Double = getAccountValue * gpb
+
+print("Der Betrag in British Pound beträgt: \(britishPoundAmount)")
+
+let japaneseYenAmount: Double = getAccountValue * jpy
+
+print("Der Betrag in Japanese Yen beträgt: \(japaneseYenAmount)")
